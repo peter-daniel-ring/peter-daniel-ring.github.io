@@ -1,0 +1,41 @@
+# Péter Dániel Ring
+
+> Data platform and AI enablement leader based in Vienna, Austria, with a decade across payments, banking, and marketplace platforms. Currently Data Platform Lead at Paddle. Open to senior leadership roles: Head of Data Platform, Director of Data Engineering, VP Data, and AI enablement leadership.
+
+## Summary
+
+- Hired to build Paddle's data platform from the ground up; now owns it end to end: ~1,000 dbt models, 100+ Airflow DAGs, 150+ Fivetran connectors, and 30TB under management, serving 130 users across nine business and data functions, including customer-facing reporting embedded in the product.
+- Operating principle: build capacity through engineering rather than headcount.
+- Specialises in data governance for regulated environments: automated RBAC, PII discovery, tagging and masking, SOC 2 audit readiness, and GDPR request handling.
+
+## Leadership
+
+- Built or rebuilt a data engineering function twice: at Shpock (for 20 analysts served by a single junior engineer, stabilised within three months) and at Paddle (platform designed from the ground up).
+- Serves nine stakeholder groups spanning security, compliance, legal, finance, go-to-market, and marketing; introduced a two-tier operating model (30 embedded consumers with joint roadmap planning, 100 self-serve users).
+- Led a team of eight at Oriana (five developers, a project lead, and a QA engineer); hires and manages direct reports, gives technical direction, and runs technical interviews.
+- Taught programming, ETL, and data integration at Codecool, ELTE, and secondary school.
+
+## AI enablement
+
+- Led the introduction of agentic workflows at Paddle: governed Snowflake access through custom agent skills, agent-driven generation and testing of Airflow DAGs, automated root-cause analysis, LLM-assisted data classification with human-in-the-loop review, and scheduled agents for cost reporting.
+- Outcomes: new pipeline delivery cut from days to under half a day; incident triage cut from half a day to minutes; governance coverage extended without adding headcount.
+- Designed with security, compliance, and legal from the outset.
+
+## Experience
+
+- Paddle — Data Platform Lead (Oct 2025 – present); Senior Data Engineer – Architect (Feb 2022 – Oct 2025)
+- Shpock (finderly GmbH) — Senior Data Engineer (Nov 2019 – Jan 2022); Team Leader, Data Engineering (Nov 2018 – Apr 2019)
+- BAWAG P.S.K. — Senior Data Engineer (May – Nov 2019): recruited to migrate the enterprise Oracle data warehouse to Snowflake in a regulated bank
+- Starschema — Data Engineer / BI Developer (2015 – 2018)
+- Oriana — Database / Software Developer, Team Leader (2013 – 2015)
+
+## Certifications
+
+- Generative AI with Snowflake; Claude Cowork; AWS Certified Solutions Architect – Associate; Stakeholder Management; Building a Data Science Team
+
+## Links
+
+- [Website](https://peter-daniel-ring.github.io/): full profile, experience, and writing
+- [LinkedIn](https://www.linkedin.com/in/ringpeter)
+- [Medium](https://medium.com/@ringpeter): articles, including the series "Data Governance for Engineers"
+- Email: peter.daniel.ring@gmail.com
