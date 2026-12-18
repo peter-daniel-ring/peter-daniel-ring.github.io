@@ -6,7 +6,7 @@
   <meta name="description" content="Péter Dániel Ring — Data Platform Lead. Data engineering, architecture, and team leadership in Vienna.">
   <meta name="author" content="Péter Dániel Ring">
   <meta property="og:title" content="Péter Dániel Ring — Data Platform Lead">
-  <meta property="og:description" content="Data professional with 9+ years in data engineering, warehousing, and cloud architecture.">
+  <meta property="og:description" content="Data engineering leader with a decade across payments, banking, and marketplace platforms — Snowflake, dbt, Airflow, data governance, and agentic workflows.">
   <meta property="og:type" content="profile">
   <title>Péter Dániel Ring — Data Platform Lead</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,9 +27,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a class="nav-cta" href="peter-ring-cv.pdf" download>Download CV</a></li>
       </ul>
     </nav>
   </header>
@@ -41,18 +39,16 @@
         <h1 id="hero-heading" class="hero-title">Péter Dániel Ring</h1>
         <p class="hero-role">Data Platform Lead at <strong>Paddle</strong></p>
         <p class="hero-lead">
-          Data professional with 9+ years in data engineering, database development, and software development —
-          passionate about data-driven solutions, cloud architecture, and building high-performing teams.
+          Data engineering leader with a decade in the field, across payments, banking, and marketplace platforms —
+          building governed, agent-assisted data platforms that scale through engineering rather than headcount.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="mailto:peter.daniel.ring@gmail.com">Get in touch</a>
-          <a class="btn btn-secondary" href="https://www.linkedin.com/in/ringpeter" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="btn btn-ghost" href="peter-ring-cv.pdf" download>Download CV (PDF)</a>
-        </div>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/ringpeter" target="_blank" rel="noopener noreferrer">LinkedIn</a>        </div>
         <ul class="hero-badges" aria-label="Highlights">
-          <li>AWS Solutions Architect</li>
-          <li>Data governance &amp; quality</li>
           <li>Snowflake · dbt · Airflow</li>
+          <li>Data governance</li>
+          <li>Agentic workflows</li>
         </ul>
       </div>
     </section>
@@ -63,25 +59,25 @@
         <div class="about-grid">
           <div class="about-content">
             <p>
-              I design and implement robust data architecture solutions — integrating structured and unstructured data
-              from diverse sources, aligning technical delivery with business goals, and driving improvements across
-              data operations.
+              I built and now own Paddle's data platform end to end: ~1,000 dbt models, 100+ Airflow DAGs, and 30TB
+              under management, serving 130 users across nine business and data functions — including customer-facing
+              reporting embedded in the product.
             </p>
             <p>
-              As a team leader, I have managed, trained, and mentored engineers, coordinated data engineering efforts,
-              and delivered advanced data models and ETL processes. My hands-on work spans complex database modeling,
-              SQL optimization, and solutions across Redshift, Snowflake, PostgreSQL, MongoDB, Neo4j, and SQL Server.
+              I build capacity through engineering rather than headcount. Agentic workflows now run pipeline generation
+              and testing, governed warehouse access, root-cause analysis, and cost reporting — cutting new pipeline
+              delivery from days to under half a day, and incident triage from half a day to minutes.
             </p>
             <p>
-              I work with Apache Airflow, Python, Spark, and Docker, and bring cloud experience across AWS, GCP, and Azure —
-              including S3, Glue, EMR, and data governance around lineage, security, cost, and quality.
+              I specialise in governance for regulated environments, with fully automated RBAC, PII discovery, tagging
+              and masking, SOC 2 audit readiness, and GDPR request handling. I have led teams of up to eight.
             </p>
           </div>
           <aside class="about-aside">
             <h3 class="aside-title">Languages</h3>
             <ul class="lang-list">
               <li><span>Hungarian</span> <em>Native or bilingual</em></li>
-              <li><span>English</span> <em>Professional working</em></li>
+              <li><span>English</span> <em>Native or bilingual</em></li>
               <li><span>German</span> <em>Elementary</em></li>
             </ul>
             <h3 class="aside-title">Recognition</h3>
@@ -103,7 +99,14 @@
             <div class="timeline-body">
               <h3>Data Platform Lead</h3>
               <p class="timeline-company">Paddle</p>
-              <p>Leading initiatives to design and implement robust data architecture. Managing integration of structured and unstructured data from diverse sources, ensuring efficient data flow and storage, and establishing processes aligned with business and technical requirements.</p>
+              <ul>
+                <li>Own the data platform end to end: ~1,000 dbt models, 100+ custom Airflow DAGs, 150+ Fivetran connectors, and 30TB under management — with one direct report and technical direction over two further engineers</li>
+                <li>Serve nine stakeholder groups across security, compliance, legal, finance, go-to-market, and marketing; 30 embedded consumers via weekly working sessions and joint roadmaps, plus 100 users on a self-serve tier</li>
+                <li>Built the platform's agentic layer — governed Snowflake access via custom agent skills and agent-driven generation and testing of Airflow DAGs — cutting new pipeline delivery from days to under half a day</li>
+                <li>Exposed pipeline logs to agent tooling for automated root-cause analysis, reducing analytics engineering incident triage from half a day to minutes</li>
+                <li>Automated governance end to end: RBAC enforced through Permifrost, PII discovery, tagging and masking, and LLM-assisted data classification with human-in-the-loop review</li>
+                <li>Automated Snowflake cost analysis and reporting through scheduled agents</li>
+              </ul>
             </div>
           </li>
 
@@ -116,11 +119,12 @@
               <h3>Senior Data Engineer — Architect</h3>
               <p class="timeline-company">Paddle</p>
               <ul>
-                <li>Owned and upgraded company data architecture</li>
-                <li>Led data quality and governance initiatives; enforced security and compliance</li>
-                <li>DataOps with Terraform and Permifrost</li>
-                <li>Managed Snowflake; developed models with dbt and Airflow DAGs</li>
-                <li>Fivetran administration; mentored colleagues and conducted technical interviews</li>
+                <li>Hired to build Paddle's data engineering platform from the ground up; designed the architecture now running the company's entire data operation</li>
+                <li>Snowflake warehouse on a medallion architecture, with AWS MWAA orchestration, Fivetran and Kinesis for batch and streaming ingestion, and structured S3 storage</li>
+                <li>Established governance for a regulated payments business: RBAC, PII handling, access tracking, SOC 2 audit readiness, and GDPR data subject requests</li>
+                <li>Delivered user-level PII masking from a single policy, enforced at query time in both Snowflake and the Omni BI layer</li>
+                <li>Introduced CI/CD for dbt, MWAA, and Permifrost, with automated testing and deployment across 60+ production pipelines</li>
+                <li>Built observability through dbt cost tracking and model lineage, surfacing spend and downstream impact before changes shipped</li>
               </ul>
             </div>
           </li>
@@ -134,11 +138,10 @@
               <h3>Senior Data Engineer</h3>
               <p class="timeline-company">Shpock App · finderly GmbH</p>
               <ul>
-                <li>Owned data architecture; led data quality and governance</li>
-                <li>Managed AWS and GCS accounts for the data team</li>
-                <li>Redshift warehouse management; migrated CRON ETL to Apache Airflow</li>
-                <li>ETL for MongoDB, Redshift, APIs (Python, Airflow, Docker); Kafka with Confluent Connect</li>
-                <li>Mentoring and technical interviews</li>
+                <li>Returned at the company's request to complete the platform programme begun in my earlier leadership role; hired and managed one direct report</li>
+                <li>Completed the migration from cron-based ETL to Apache Airflow, eliminating silent pipeline failures and restoring analyst confidence in reporting</li>
+                <li>Introduced version-controlled schemas, structured access control, and monitoring — taking the platform from fragile to stable and operable</li>
+                <li>Re-architected the A/B testing pipeline from MongoDB to Kafka streaming into S3, cutting infrastructure cost and opening experiment data to product teams</li>
               </ul>
             </div>
           </li>
@@ -152,9 +155,9 @@
               <h3>Senior Data Engineer</h3>
               <p class="timeline-company">BAWAG P.S.K.</p>
               <ul>
-                <li>Ingestion framework from Azure Blob to Snowflake (Python, Azure Data Factory)</li>
-                <li>Analytical framework for scripts and programs on Snowflake</li>
-                <li>Migration from Oracle DWH to Snowflake; CI/CD with Jenkins; Oracle PL/SQL</li>
+                <li>Recruited to migrate the enterprise Oracle data warehouse to Snowflake in a regulated banking environment</li>
+                <li>Built the ingestion framework from Azure Blob Storage into Snowflake, onboarding each domain with its source system owners</li>
+                <li>Ran Oracle and Snowflake in parallel with systematic cross-validation, proving equivalence before decommissioning</li>
               </ul>
             </div>
           </li>
@@ -167,6 +170,11 @@
             <div class="timeline-body">
               <h3>Team Leader — Data Engineering</h3>
               <p class="timeline-company">Shpock App · finderly GmbH</p>
+              <ul>
+                <li>Hired to rebuild the data engineering function supporting 20 analysts, then served by a single junior engineer on error-suppressing cron pipelines</li>
+                <li>Stabilised the platform within three months, eliminating silent failures</li>
+                <li>Defined the target Airflow architecture and began migration; the role was eliminated when the company was acquired and restructured</li>
+              </ul>
             </div>
           </li>
 
@@ -179,9 +187,9 @@
               <h3>Data Engineer / BI Developer</h3>
               <p class="timeline-company">Starschema Ltd</p>
               <ul>
-                <li><strong>Data Foundation:</strong> Spark, Python, Elasticsearch, Jupyter; AWS EMR, Talend ETL/MDM</li>
-                <li><strong>Codecool:</strong> ETL and Talend instructor — course materials, workshops, best practices</li>
-                <li><strong>Enterprise Data Lake:</strong> Talend ELT framework; Oracle, Postgres, DB2, files, Box, APIs; Greenplum optimization</li>
+                <li>Delivered an ETL framework integrating multiple enterprise source systems into Greenplum for General Electric</li>
+                <li>Built a Kafka-to-Elasticsearch streaming pipeline on Spark</li>
+                <li>Taught ETL and data integration at Codecool, designing course materials and running workshops</li>
               </ul>
             </div>
           </li>
@@ -195,9 +203,9 @@
               <h3>Database / Software Developer — Team Leader</h3>
               <p class="timeline-company">Oriana</p>
               <ul>
-                <li>Led a team of five; one-to-ones, appraisals, and SQL development mentoring</li>
-                <li>Translated client requirements into specs; automated database applications</li>
-                <li>Performance tuning with execution plans and SQL Sentry Plan Explorer</li>
+                <li>Promoted to Team Leader after one year; led a team of eight — five developers, a project lead, and a QA engineer</li>
+                <li>Owned technical direction, product vision, and customer expectations across custom CRM and web platform delivery</li>
+                <li>SQL performance optimisation on production systems, including execution plan analysis of slow queries</li>
               </ul>
             </div>
           </li>
@@ -291,22 +299,7 @@
           <li>R Programming</li>
           <li>Stakeholder Management</li>
           <li>Claude Cowork</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="education" class="section section-alt">
-      <div class="container">
-        <h2 class="section-title">Education</h2>
-        <ul class="edu-list">
-          <li>
-            <h3>Eötvös Loránd University (ELTE)</h3>
-            <p>Master, Mathematics and Computer Science · 2005</p>
-          </li>
-          <li>
-            <h3>Széchenyi István High School, Százhalombatta</h3>
-            <p>High School, Computer Science · 2001 — 2005</p>
-          </li>
+          <li>Generative AI with Snowflake</li>
         </ul>
       </div>
     </section>
@@ -341,9 +334,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="year"></span> Péter Dániel Ring</p>
-      <a href="peter-ring-cv.pdf" download>PDF resume</a>
-    </div>
+      <p>&copy; <span id="year"></span> Péter Dániel Ring</p>    </div>
   </footer>
 
   <script src="js/main.js"></script>
