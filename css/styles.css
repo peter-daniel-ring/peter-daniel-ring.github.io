@@ -568,39 +568,6 @@ ul {
   color: var(--text-muted);
 }
 
-/* ——— Education ——— */
-.edu-list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.edu-list li {
-  padding: 1.5rem 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.edu-list li:first-child {
-  padding-top: 0;
-}
-
-.edu-list li:last-child {
-  border-bottom: none;
-  padding-bottom: 0;
-}
-
-.edu-list h3 {
-  margin: 0 0 0.35rem;
-  font-size: 1.125rem;
-  font-weight: 600;
-}
-
-.edu-list p {
-  margin: 0;
-  color: var(--text-muted);
-  font-size: 0.975rem;
-}
-
 /* ——— Contact ——— */
 .contact-section {
   padding-bottom: 6rem;
